@@ -92,8 +92,7 @@ HUGGINGFACE_API_KEY=your_huggingface_api_key
 
 1. **Clone the repository**
    ```bash
-   git clone <repository-url>
-   cd f1chatbot
+   git clone https://github.com/rvega1204/RAG-F1-ChatBot.git
    ```
 
 2. **Install dependencies**
